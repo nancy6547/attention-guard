@@ -1,4 +1,4 @@
-\# Attention Guard 
+\#ATTETION GUARD
 
 
 
@@ -7,7 +7,6 @@ Attention Guard is a Windows-based machine learning system that detects
 attention drift and doomscrolling behavior in real time using system-level
 
 signals.
-
 
 
 Unlike typical productivity tools, this project focuses on behavioral
