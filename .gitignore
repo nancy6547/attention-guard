@@ -1,14 +1,10 @@
-# Python
 __pycache__/
 *.pyc
-
-# Virtual environment
 venv/
-
-# Data / logs
+.venv/
 *.csv
 *.pkl
-
-# OS
+*.joblib
 .DS_Store
 Thumbs.db
+*.zip

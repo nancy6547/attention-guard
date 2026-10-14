@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "attention-guard"
+version = "2.0.0"
+description = "Notices when you drift from work to doomscrolling, learns from your own check-ins, and nudges you back. Everything stays on your computer."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Nancy Singh" }]
+requires-python = ">=3.10"
+dependencies = ["psutil>=5.9", "pynput>=1.7", "plyer>=2.1", "pystray>=0.19", "Pillow>=10", "scikit-learn>=1.3", "joblib>=1.3", "pywin32>=306; sys_platform == 'win32'"]
+
+[project.scripts]
+attention-guard = "attention_guard.__main__:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["attention_guard"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
